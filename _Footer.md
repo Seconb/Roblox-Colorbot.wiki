@@ -1,1 +1,1 @@
-Test
+Face any issues? Check the troubleshooting steps. If all else fails, ask in the Issues tab or the [Discord](https://discord.gg/nDREsRUj9V).
