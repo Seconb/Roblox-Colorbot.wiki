@@ -9,7 +9,7 @@ Video Tutorial: [Streamable Video](https://streamable.com/8j13ay)
 - Go into a Roblox game where the enemies are outlined
 
 - Take a screenshot of an enemy. Note that in Bad Business you may need to take screenshots of multiple enemies because the colors may vary. 
- [Example Link](https://i.imgur.com/aUlif9D.png)
+ [Bad Business Example Link](https://i.imgur.com/aUlif9D.png)
 
 - Save that image to your PC and then open it in the HSV tool.
 
