@@ -1,5 +1,7 @@
 # Guide to using the custom UPPER COLOR and LOWER COLOR
 
+Video Tutorial: ![](https://streamable.com/8j13ay)
+
 - Download the HSV tool from: https://github.com/Seconb/Roblox-Colorbot/releases/tag/ColorTool
 
 - Extract it and run it
@@ -14,5 +16,3 @@
 - Adjust the H, S, and V sliders so that the only thing visible on the image is the enemy outline. After you do this, go to the dropdown that says "UPPER" and change it to "LOWER", then adjust it again.
 
 - Once you have that done, click "Print UPPER LOWER", then go to the Command Prompt / Black box to copy and paste the UPPER and LOWER color into your config.ini file.
-
-This is complicated for newer users, and a video tutorial will be released eventually.
