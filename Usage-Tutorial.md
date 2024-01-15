@@ -8,7 +8,9 @@
 
 - Open the Roblox game for the colorbot to be used in (i.e Arsenal, Aimblox, Bad Business). Adjust the enemy outlines accordingly (if possible in said game).
 
-- Launch the colorbot from the .exe and use. After making changes to "config.ini", save them to the file and restart the colorbot.
+- Launch the colorbot from the .exe. In Arsenal, enable Enemy Outlines and change the color to match the one selected in the config. In Bad Business, set Outline Transparency to 0 and set the **enemy** color to match exactly what you have in the config. 
+
+- After making changes to "config.ini", save them to the file and restart the colorbot.
 
 - Note: For Arsenal, the lowest graphics settings are recommended. 
         - Turning off Kill Effects, Ragdolls, and Shadows while turning on Basic Skins and Disable Bloom is recommended but not required.
