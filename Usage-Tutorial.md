@@ -12,3 +12,17 @@
 
 - Note: For Arsenal, the lowest graphics settings are recommended. 
         - Turning off Kill Effects, Ragdolls, and Shadows while turning on Basic Skins and Disable Bloom is recommended but not required.
+
+# For developers (Running the .py rather than the .exe in order to modify the source code manually)
+
+- Use Windows 10+ with "Mouse Acceleration" disabled
+
+- [Download the lastest source code as a .zip](https://github.com/Seconb/Roblox-Colorbot)
+
+- Download [Python](https://www.python.org/) if it isn't already installed. If you have another version already, then don't install it.
+
+- Important: Check "Add Python to PATH" in the installer before installing Python.
+
+- Extract the colorbot then run installer.bat and wait for it to finish.
+
+- Modify your config and run the .py. If it crashes instantly, make sure you're using the right Python version with Add to PATH enabled.
