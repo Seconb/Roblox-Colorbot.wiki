@@ -1,2 +1,0 @@
-# Welcome! This page is unfinished but over time, it will be developed into a full Wiki for the colorbot.
-- Plans are currently for me to add this project to my portfolio, thus this page will have an especially organized wiki.
