@@ -1,6 +1,6 @@
 # Guide to using the custom UPPER COLOR and LOWER COLOR
 
-Video Tutorial: ![](https://streamable.com/8j13ay)
+Video Tutorial: [Streamable Video](https://streamable.com/8j13ay)
 
 - Download the HSV tool from: https://github.com/Seconb/Roblox-Colorbot/releases/tag/ColorTool
 
