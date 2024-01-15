@@ -10,4 +10,5 @@
 
 - Launch the colorbot from the .exe and use. After making changes to "config.ini", save them to the file and restart the colorbot.
 
-- Note: For Arsenal, the lowest graphics settings are recommended. Enabling "Basic Models" and "No Textures" is especially recommended.
+- Note: For Arsenal, the lowest graphics settings are recommended. 
+        - Turning off Kill Effects, Ragdolls, and Shadows while turning on Basic Skins and Disable Bloom is recommended but not required.
