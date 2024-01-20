@@ -14,5 +14,6 @@ Video Tutorial: [Streamable Video](https://streamable.com/8j13ay)
 - Save that image to your PC and then open it in the HSV tool.
 
 - Adjust the H, S, and V sliders so that the only thing visible on the image is the enemy outline. After you do this, go to the dropdown that says "UPPER" and change it to "LOWER", then adjust it again.
+     - This is hard to describe in text, the video tutorial will probably help a lot here.
 
 - Once you have that done, click "Print UPPER LOWER", then go to the Command Prompt / Black box to copy and paste the UPPER and LOWER color into your config.ini file.
