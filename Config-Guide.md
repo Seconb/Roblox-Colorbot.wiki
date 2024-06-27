@@ -62,3 +62,12 @@ Below is a full guide to each and every section of the config. Originally featur
 
 - **HIDE_CONSOLE**: `enabled/disabled`
   - Hides the menu entirely. Note that you won't be able to tell if the colorbot is on or not and will have to use Task Manager to close it.
+
+- **SHOW_FOV**: `enabled/disabled`
+  - Creates an overlay, a circle that represents the size of your FOV
+
+- **CAM_FOV_COLOR**: `0-255, 0-255, 0-255`
+  - Color of the Cam FOV circle. RGB, not HSV like the custom color.
+
+- **AIM_FOV_COLOR**: `0-255, 0-255, 0-255`
+  - Color of the Aim FOV circle. RGB, not HSV like the custom color.
