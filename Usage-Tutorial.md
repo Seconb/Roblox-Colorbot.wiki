@@ -10,7 +10,7 @@
 
 - Launch the colorbot from the .exe. In Arsenal, enable Enemy Outlines and change the color to match the one selected in the config. In Bad Business, set Outline Transparency to 0 and set the **enemy** color to match exactly what you have in the config. 
 
-- After making changes to "config.ini", save them to the file and restart the colorbot.
+- After making changes to config.xt, save them to the file and restart the colorbot or use the UPDATE_KEY feature.
 
 - Note: For Arsenal, the lowest graphics settings are recommended. 
         - Turning off Kill Effects, Ragdolls, and Shadows while turning on Basic Skins and Disable Bloom is recommended but not required.
