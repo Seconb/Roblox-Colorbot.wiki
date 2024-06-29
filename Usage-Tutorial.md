@@ -4,7 +4,7 @@
 
 - Download the latest version from this [page](https://github.com/Seconb/Arsenal-Colorbot/releases)
 
-- Extract the files to a folder of your choice, then navigate to "_internal" and open "config.ini" in a text editor such as Notepad. Modify the configuration to your liking and test out different settings.
+- Extract the files to a folder of your choice, then navigate to config.txt in a text editor such as Notepad. Modify the configuration to your liking and test out different settings.
 
 - Open the Roblox game for the colorbot to be used in (i.e Arsenal, Aimblox, Bad Business). Adjust the enemy outlines accordingly (if possible in said game).
 
